@@ -1,0 +1,33 @@
+.container-website{
+    width: 100%;
+    justify-content: center;
+    display: flex;
+}
+
+.navbar{
+    display: inline;
+}
+
+.div-navbar{
+    background-color: #eae211;
+    width: 50vw;
+    height: 50px;
+    align-items: center;
+    padding: 0px 7px 0px 7px;
+    justify-content: space-between;
+    display: flex;
+    border-radius: 7px;
+}
+
+#Logo{
+    width: 30px;
+}
+
+.logo-web{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #131010;
+    border-radius: 17px;
+    color: #ece211;
+}
